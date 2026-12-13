@@ -1,4 +1,3 @@
-import { Sparkles } from 'lucide-react'
 import { ZomatoOrderButton } from './MenuCardPrimitives'
 import { DEFAULT_ZOMATO_URL } from '../data/menu'
 
@@ -21,15 +20,17 @@ export default function Navbar({
 
   return (
     <header className="fixed top-0 inset-x-0 z-40 transform-gpu bg-cream/85 backdrop-blur-md border-b border-chai/10">
-      <div className="mx-auto flex max-w-6xl items-center justify-between px-4 sm:px-6 py-3.5">
+      <div className="mx-auto flex max-w-6xl items-center justify-between px-4 sm:px-6 py-2.5 sm:py-3">
         <a
           href="/"
           onClick={(e) => handleNavClick(e, '#home')}
           className="group inline-flex items-center gap-2 focus:outline-none"
         >
-          <span className="inline-flex h-9 w-9 items-center justify-center rounded-2xl bg-golden text-chai shadow-sm border-b-2 border-amber-700 transition-transform group-hover:rotate-6">
-            <Sparkles className="h-4 w-4" />
-          </span>
+          <img
+            src="/images/vadu-logo.png"
+            alt="Vadu logo"
+            className="h-11 w-11 sm:h-12 sm:w-12 object-contain transition-transform duration-200 group-hover:rotate-6 group-hover:scale-105"
+          />
           <span className="font-display font-extrabold text-2xl sm:text-3xl tracking-tight text-chai">
             Vadu
           </span>

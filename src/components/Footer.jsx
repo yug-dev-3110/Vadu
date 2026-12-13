@@ -1,5 +1,5 @@
 import { motion } from 'motion/react'
-import { Clock, ExternalLink, Heart, MapPin, Sparkles } from 'lucide-react'
+import { Clock, ExternalLink, Heart, MapPin } from 'lucide-react'
 
 const CURRENT_YEAR = new Date().getFullYear()
 
@@ -46,10 +46,14 @@ export default function Footer({ onNavigate }) {
             <a
               href="#home"
               onClick={(e) => handleLinkClick(e, '#home')}
-              className="inline-flex items-center gap-2.5"
+              className="group inline-flex items-center gap-3"
             >
-              <span className="inline-flex h-10 w-10 items-center justify-center rounded-2xl bg-golden text-chai">
-                <Sparkles className="h-5 w-5" />
+              <span className="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-cream p-1 shadow-sm border-b-2 border-amber-500/80 transition-transform duration-200 group-hover:rotate-6">
+                <img
+                  src="/images/vadu-logo.png"
+                  alt="Vadu logo"
+                  className="h-full w-full object-contain"
+                />
               </span>
               <span className="font-display text-3xl font-extrabold tracking-tight text-cream">
                 Vadu
