@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Baloo 2", cursive;
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+  --color-cream: #FFF8EE;
+  --color-butter: #FEF0D8;
+  --color-golden: #F59E0B;
+  --color-chilli: #E11D48;
+  --color-chutney: #16A34A;
+  --color-chai: #3B2314;
+}
+
+@layer base {
+  html,
+  body {
+    @apply overflow-x-clip;
+  }
+
+  body {
+    @apply text-chai font-sans antialiased;
+    background-color: #FFF8EE;
+    background-image:
+      radial-gradient(circle at 12% 14%, rgba(245, 158, 11, 0.16) 0%, transparent 42%),
+      radial-gradient(circle at 86% 24%, rgba(225, 29, 72, 0.08) 0%, transparent 38%),
+      radial-gradient(circle at 20% 62%, rgba(245, 158, 11, 0.14) 0%, transparent 45%),
+      radial-gradient(circle at 82% 85%, rgba(254, 240, 216, 0.9) 0%, transparent 50%),
+      linear-gradient(180deg, #FFFDF8 0%, #FEF3DF 28%, #FFF7EA 58%, #FDECD0 85%, #FFF8EE 100%);
+  }
+}
